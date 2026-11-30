@@ -8,6 +8,7 @@
 | --- | --- |
 | [minitool-claw](https://github.com/ccxcccx/minitool-claw) | **咔哒抓娃娃** · 街机风抓娃娃：时机爪 QTE、连击狂暴、程序合成音效，纯原生 HTML/CSS/JS |
 | [minitool-guzi](https://github.com/ccxcccx/minitool-guzi) | **谷子收藏 · 痛包工坊** · 谷子收集与痛包装扮小游戏 |
+| [minitool](https://github.com/ccxcccx/minitool) | **小红书小工具合集** · 5 个已上架 / 审核中的小工具：[雪山速降](https://github.com/ccxcccx/minitool/tree/main/ski)（Three.js 3D 滑雪，30 关、5 个 Q 版角色、NPC 对手竞速）、[清洁强迫症](https://github.com/ccxcccx/minitool/tree/main/clean)（高压水枪解压）、[摸鱼钓鱼](https://github.com/ccxcccx/minitool/tree/main/fishing)（休闲钓鱼图鉴）、[备考倒计时](https://github.com/ccxcccx/minitool/tree/main/exam)、[番茄钟](https://github.com/ccxcccx/minitool/tree/main/pomodoro) |
 
 ## 📈 数据与分析
 
