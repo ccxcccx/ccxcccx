@@ -28,6 +28,12 @@
 | [scrapy](https://github.com/ccxcccx/scrapy) | **Scrapy 数据爬虫** · 含雪球（`xueqiu`）等金融数据抓取脚本与 Demo |
 | [ruiyi-collector](https://github.com/ccxcccx/ruiyi-collector) | **充装采集器配置平台** · 基于 RuoYi（若依）的 `ruoyi-rsconfig` 采集器状态查询、维护升级与充装记录实时转发系统 |
 
+## 🤖 AI SkillPay 技能包（可上架支付宝 SkillPay / 腾讯 SkillHub）
+
+| 仓库 | 说明 |
+| --- | --- |
+| [skillpay-skills](https://github.com/ccxcccx/skillpay-skills) | **9个可直接上架的AI Skill包** · 爆款文案、Excel转PPT、办公三件套、雅思批改、金融分析、生活决策、电商运营、程序员工具、行业模板包 · 含SKILL.md、封面图、上架清单 |
+
 ## 📚 学习与实验
 
 | 仓库 | 说明 |
