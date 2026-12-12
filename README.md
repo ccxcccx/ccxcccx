@@ -11,6 +11,9 @@
 | [minitool-claw](https://github.com/ccxcccx/minitool-claw) | **咔哒抓娃娃** · 街机风抓娃娃：时机爪 QTE、连击狂暴、程序合成音效，纯原生 HTML/CSS/JS |
 | [minitool-guzi](https://github.com/ccxcccx/minitool-guzi) | **谷子收藏 · 痛包工坊** · 谷子收集与痛包装扮小游戏 |
 | [minitool-brawler](https://github.com/ccxcccx/minitool-brawler) | **街头猫拳师** · 街机风横版格斗：6 关闯关、连段/闪避/跳跃、马里奥式水管进管、吃鱼变大、双阶段 Boss 大招与霸体对决，纯 HTML/CSS/JS |
+| [minitool-tidy](https://github.com/ccxcccx/minitool-tidy) | **塞得刚刚好** · 收纳解谜：拖拽物件填满分区收纳格，L 形旋转、托盘自动补位，100 关（种子生成 + 求解器校验必有解）、每日挑战、赞赏作者，纯 HTML/CSS/JS |
+| [minitool-pop](https://github.com/ccxcccx/minitool-pop) | **啵啵突围** · 泡泡爆破闯关：摇杆走位放啵啵炸小怪，50 关 + 每日挑战、4 色像素角色、道具成长、赞赏作者，纯 HTML/CSS/JS + Canvas |
+| [minitool-hanabi](https://github.com/ccxcccx/minitool-hanabi) | **写个烟花** · 写字或画图，按笔画轨迹放一束专属烟花：多笔触配色、存相册、分享笔记、赞赏作者，纯 HTML/CSS/JS + Canvas |
 | [minitool](https://github.com/ccxcccx/minitool) | **小红书小工具合集** · 5 个已上架 / 审核中的小工具：[雪山速降](https://github.com/ccxcccx/minitool/tree/main/ski)（Three.js 3D 滑雪，30 关、5 个 Q 版角色、NPC 对手竞速）、[清洁强迫症](https://github.com/ccxcccx/minitool/tree/main/clean)（高压水枪解压）、[摸鱼钓鱼](https://github.com/ccxcccx/minitool/tree/main/fishing)（休闲钓鱼图鉴）、[备考倒计时](https://github.com/ccxcccx/minitool/tree/main/exam)、[番茄钟](https://github.com/ccxcccx/minitool/tree/main/pomodoro) |
 
 ## 🕹️ 跨平台小游戏（TapTap / 微信）
