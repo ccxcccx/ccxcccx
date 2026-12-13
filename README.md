@@ -15,6 +15,9 @@
 | [minitool-pop](https://github.com/ccxcccx/minitool-pop) | **啵啵突围** · 泡泡爆破闯关：摇杆走位放啵啵炸小怪，50 关 + 每日挑战、4 色像素角色、道具成长、赞赏作者，纯 HTML/CSS/JS + Canvas |
 | [minitool-hanabi](https://github.com/ccxcccx/minitool-hanabi) | **写个烟花** · 写字或画图，按笔画轨迹放一束专属烟花：多笔触配色、存相册、分享笔记、赞赏作者，纯 HTML/CSS/JS + Canvas |
 | [minitool](https://github.com/ccxcccx/minitool) | **小红书小工具合集** · 5 个已上架 / 审核中的小工具：[雪山速降](https://github.com/ccxcccx/minitool/tree/main/ski)（Three.js 3D 滑雪，30 关、5 个 Q 版角色、NPC 对手竞速）、[清洁强迫症](https://github.com/ccxcccx/minitool/tree/main/clean)（高压水枪解压）、[摸鱼钓鱼](https://github.com/ccxcccx/minitool/tree/main/fishing)（休闲钓鱼图鉴）、[备考倒计时](https://github.com/ccxcccx/minitool/tree/main/exam)、[番茄钟](https://github.com/ccxcccx/minitool/tree/main/pomodoro) |
+| [moto-racing](https://github.com/ccxcccx/moto-racing) | **摩托狂飙** · 夜色公路摩托车竞速：4 种公路场景选择、DOM HUD、3-2-1 倒计时、结算数据网格、打赏入口，纯 HTML/CSS/JS + Canvas（Kenney CC0 素材 + Web Audio 音效） |
+| [flash-bay-racing](https://github.com/ccxcccx/flash-bay-racing) | **暴走机车：抢镜赛** · 摩托竞速小游戏；此仓库为竞速强化工作区，模块化原生 JS 玩法模块（race / services / paint / play）+ Canvas |
+| [snowfield-lettering](https://github.com/ccxcccx/snowfield-lettering) | **雪地来信** · 小红书小工具（审核中，仓库暂空） |
 
 ## 🕹️ 跨平台小游戏（TapTap / 微信）
 
