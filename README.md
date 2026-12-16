@@ -19,6 +19,7 @@
 | [flash-bay-racing](https://github.com/ccxcccx/flash-bay-racing) | **暴走机车：抢镜赛** · 摩托竞速小游戏；此仓库为竞速强化工作区，模块化原生 JS 玩法模块（race / services / paint / play）+ Canvas |
 | [snowfield-lettering](https://github.com/ccxcccx/snowfield-lettering) | **雪地来信** · 小红书小工具（审核中，仓库暂空） |
 | [year-grid](https://github.com/ccxcccx/year-grid) | **2026年度档案馆** · 把2026装订成一本档案：九句年度提示选片、6 种装订风格（九宫格档案 / 胶卷长条 / 拍立得桌面 / 报纸头版 / 杂志封面 / 票根套票）、EXIF 月度分布年度数据报告、加图暗房显影 +「已归档」印章仪式，纯原生 HTML/CSS/JS + Canvas（小工具审核中） |
+| [ecommerce-profit-box](https://github.com/ccxcccx/ecommerce-profit-box) | **电商利润决策箱** · 小红书小工具容器离线 H5（MVP）：8 个经营计算器——单品利润、目标定价、投流保本、佣金、满减优惠、直播场次利润、库存周转、多商品利润对比，纯 HTML/CSS/JS 无依赖 |
 
 ## 🕹️ 跨平台小游戏（TapTap / 微信）
 
@@ -35,6 +36,7 @@
 | [stock](https://github.com/ccxcccx/stock) | **股票管理后台** · 基于 RuoYi（若依）扩展的 `ruoyi-stock` 股票业务与数据管理系统 |
 | [scrapy](https://github.com/ccxcccx/scrapy) | **Scrapy 数据爬虫** · 含雪球（`xueqiu`）等金融数据抓取脚本与 Demo |
 | [ruiyi-collector](https://github.com/ccxcccx/ruiyi-collector) | **充装采集器配置平台** · 基于 RuoYi（若依）的 `ruoyi-rsconfig` 采集器状态查询、维护升级与充装记录实时转发系统 |
+| [disk-analyzer](https://github.com/ccxcccx/disk-analyzer) | **磁盘清理分析工具** · 只读扫描 → 可编辑清理计划 → 人工确认 → 回收站安全删除，每项附判断依据与风险等级；Python 单文件 CLI（零依赖）+ Rust 原生 GUI 双版本，中英文档 |
 
 ## 🤖 AI SkillPay 技能包（可上架支付宝 SkillPay / 腾讯 SkillHub）
 
