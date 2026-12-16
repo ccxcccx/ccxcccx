@@ -18,6 +18,7 @@
 | [moto-racing](https://github.com/ccxcccx/moto-racing) | **摩托狂飙** · 夜色公路摩托车竞速：4 种公路场景选择、DOM HUD、3-2-1 倒计时、结算数据网格、打赏入口，纯 HTML/CSS/JS + Canvas（Kenney CC0 素材 + Web Audio 音效） |
 | [flash-bay-racing](https://github.com/ccxcccx/flash-bay-racing) | **暴走机车：抢镜赛** · 摩托竞速小游戏；此仓库为竞速强化工作区，模块化原生 JS 玩法模块（race / services / paint / play）+ Canvas |
 | [snowfield-lettering](https://github.com/ccxcccx/snowfield-lettering) | **雪地来信** · 小红书小工具（审核中，仓库暂空） |
+| [year-grid](https://github.com/ccxcccx/year-grid) | **2026年度档案馆** · 把2026装订成一本档案：九句年度提示选片、6 种装订风格（九宫格档案 / 胶卷长条 / 拍立得桌面 / 报纸头版 / 杂志封面 / 票根套票）、EXIF 月度分布年度数据报告、加图暗房显影 +「已归档」印章仪式，纯原生 HTML/CSS/JS + Canvas（小工具审核中） |
 
 ## 🕹️ 跨平台小游戏（TapTap / 微信）
 
