@@ -17,7 +17,7 @@
 | [minitool](https://github.com/ccxcccx/minitool) | **小红书小工具合集** · 5 个已上架 / 审核中的小工具：[雪山速降](https://github.com/ccxcccx/minitool/tree/main/ski)（Three.js 3D 滑雪，30 关、5 个 Q 版角色、NPC 对手竞速）、[清洁强迫症](https://github.com/ccxcccx/minitool/tree/main/clean)（高压水枪解压）、[摸鱼钓鱼](https://github.com/ccxcccx/minitool/tree/main/fishing)（休闲钓鱼图鉴）、[备考倒计时](https://github.com/ccxcccx/minitool/tree/main/exam)、[番茄钟](https://github.com/ccxcccx/minitool/tree/main/pomodoro) |
 | [moto-racing](https://github.com/ccxcccx/moto-racing) | **摩托狂飙** · 夜色公路摩托车竞速：4 种公路场景选择、DOM HUD、3-2-1 倒计时、结算数据网格、打赏入口，纯 HTML/CSS/JS + Canvas（Kenney CC0 素材 + Web Audio 音效） |
 | [flash-bay-racing](https://github.com/ccxcccx/flash-bay-racing) | **暴走机车：抢镜赛** · 摩托竞速小游戏；此仓库为竞速强化工作区，模块化原生 JS 玩法模块（race / services / paint / play）+ Canvas |
-| [snowfield-lettering](https://github.com/ccxcccx/snowfield-lettering) | **雪地来信** · 小红书小工具（审核中，仓库暂空） |
+| [snowfield-lettering](https://github.com/ccxcccx/snowfield-lettering) | **雪地来信 · 写给冬天** · 小红书小工具：雪景画布自由书写，三色雪痕 + 压感粗细 + 橡皮撤回，笔迹停笔后缓缓淡去，离线雪地摩擦音效，导出 PNG / 平台分享 / 赞赏入口，纯 HTML/CSS/JS + Canvas（审核中） |
 | [year-grid](https://github.com/ccxcccx/year-grid) | **2026年度档案馆** · 把2026装订成一本档案：九句年度提示选片、6 种装订风格（九宫格档案 / 胶卷长条 / 拍立得桌面 / 报纸头版 / 杂志封面 / 票根套票）、EXIF 月度分布年度数据报告、加图暗房显影 +「已归档」印章仪式，纯原生 HTML/CSS/JS + Canvas（小工具审核中） |
 | [ecommerce-profit-box](https://github.com/ccxcccx/ecommerce-profit-box) | **电商利润决策箱** · 小红书小工具容器离线 H5（MVP）：8 个经营计算器——单品利润、目标定价、投流保本、佣金、满减优惠、直播场次利润、库存周转、多商品利润对比，纯 HTML/CSS/JS 无依赖 |
 
